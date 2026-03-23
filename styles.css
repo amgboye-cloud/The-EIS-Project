@@ -127,6 +127,7 @@ main{
     border-radius: 30px;
     font-family: poppins;
     margin: 0 10px;
+    color: black;
 }
 .imBox{
     position: relative;
@@ -401,7 +402,8 @@ main{
     width: 85%;
     height: 40px;
     border-radius: 30px;
-    border: 1px solid ;
+    border: 1px solid black;
+    color: black;
     font-family: poppins;
     font-weight: bold;
     margin: 10px auto;
@@ -416,6 +418,7 @@ main{
 .basecolor{
     background: linear-gradient(120deg,rgb(73, 72, 72),rgb(255, 196, 0));
     color: white;
+    border: none;
 }
 .prim{
     background-color: rgb(239, 158, 8);
@@ -684,6 +687,8 @@ main{
     .long,.short{
         width: 300px;
         margin: auto;
+        padding: 1rem 2rem;
+
 
     }
     .bentBox{
@@ -700,6 +705,9 @@ main{
         margin: auto;
         width: 300px;
 
+    }
+    .secD2{
+        width: 100%;
     }
     .sec2,.darkYellow{
         font-size: 14px;
@@ -749,13 +757,15 @@ main{
         height: 50px;
         border-radius: 5px;
     }
+    .divider{
+        margin: 0;
+    }
 
     .footerDetails{
         flex-direction: column;
+        justify-content: space-between;
     }
-    .box{
-     margin: auto;
-    }
+
     .last{
         flex-direction: column;
         margin: auto;
